@@ -1,0 +1,18 @@
+[MASTER]
+ignore=CVS,.git,__pycache__,venv,env
+ignore-patterns=test_.*?py
+
+[MESSAGES CONTROL]
+disable=C0111,R0903,W0212
+
+[FORMAT]
+max-line-length=100
+indent-string='    '
+
+[BASIC]
+good-names=i,j,k,ex,Run,_,id,db
+
+[DESIGN]
+max-args=7
+max-attributes=10
+max-public-methods=20
